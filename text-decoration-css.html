@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>آموزش text-decoration در CSS</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Lalezar&display=swap");
+
+      * {
+        box-sizing: border-box;
+        font-family: lalezar;
+      }
+
+      body {
+        margin: 0;
+        padding: 35px;
+        background: #eef2f7;
+        color: #17243a;
+        font-family: lalezar, sans-serif;
+      }
+
+      .page {
+        max-width: 1500px;
+        margin: auto;
+        padding: 35px 45px;
+        background: white;
+        border: 1px solid #dce4ef;
+        border-radius: 18px;
+        box-shadow: 0 10px 35px #1c355215;
+      }
+
+      header {
+        padding: 25px;
+        margin-bottom: 30px;
+        color: white;
+        background: #173c68;
+        border-radius: 12px;
+        text-align: center;
+      }
+
+      header h1 {
+        margin: 0;
+        font-size: 30px;
+      }
+
+      header p {
+        margin: 0;
+        font-size: 25px;
+        text-shadow: 0 0 5px yellow;
+      }
+
+      .section-title {
+        margin: 35px 0 18px;
+        padding-bottom: 12px;
+        border-bottom: 2px solid #e4eaf1;
+        font-size: 21px;
+        color: #173c68;
+      }
+
+      .item {
+        display: grid;
+        grid-template-columns: 1fr 460px;
+        align-items: center;
+        gap: 25px;
+
+        min-height: 85px;
+        padding: 15px 22px;
+        margin-bottom: 12px;
+
+        background: #ffffff;
+        border: 1px solid #c8d3e0;
+        border-radius: 10px;
+      }
+
+      .sample {
+        margin: 0;
+        font-size: 25px;
+        white-space: nowrap;
+        color: #26364b;
+      }
+
+      .code {
+        direction: ltr;
+        text-align: left;
+        white-space: nowrap;
+
+        padding: 12px 15px;
+        background: #c9cccf;
+        border-radius: 7px;
+        color: #0e4279;
+        font:
+          15px/1.8 Consolas,
+          monospace;
+      }
+
+      /* مقادیر اصلی */
+
+      .underline {
+        text-decoration: underline;
+      }
+
+      .overline {
+        text-decoration: overline;
+      }
+
+      .line-through {
+        text-decoration: line-through;
+      }
+
+      .none {
+        text-decoration: none;
+      }
+
+      .spelling {
+        text-decoration: spelling-error;
+      }
+
+      .grammar {
+        text-decoration: grammar-error;
+      }
+
+      /* ترکیب مقادیر */
+
+      .underline-overline {
+        text-decoration: underline overline;
+      }
+
+      .underline-through {
+        text-decoration: underline line-through;
+      }
+
+      .overline-through {
+        text-decoration: overline line-through;
+      }
+
+      /* ویژگی‌های تکمیلی */
+
+      .red {
+        text-decoration-line: underline;
+        text-decoration-color: #e23e48;
+      }
+
+      .dotted {
+        text-decoration-line: underline;
+        text-decoration-style: dotted;
+      }
+
+      .dashed {
+        text-decoration-line: underline;
+        text-decoration-style: dashed;
+      }
+
+      .wavy {
+        text-decoration-line: underline;
+        text-decoration-style: wavy;
+      }
+
+      .thick {
+        text-decoration-line: underline;
+        text-decoration-thickness: 4px;
+        text-underline-offset: 8px;
+      }
+
+      .combined {
+        text-decoration-line: underline;
+        text-decoration-style: wavy;
+        text-decoration-color: #159b79;
+        text-decoration-thickness: 3px;
+        text-underline-offset: 10px;
+      }
+
+      .feature {
+        background: #f7f9fc;
+      }
+
+      .note {
+        margin-top: 25px;
+        padding: 15px;
+        background: #fff8e9;
+        border-right: 4px solid #e5a638;
+        border-radius: 6px;
+        color: #795a20;
+        font-size: 14px;
+        line-height: 2;
+      }
+
+      .footer {
+        margin-top: 30px;
+        padding: 22px;
+        text-align: center;
+        background: #edf4ff;
+        color: #173c68;
+        border-radius: 10px;
+        font-size: 21px;
+        font-weight: bold;
+      }
+
+      @media (max-width: 900px) {
+        body {
+          padding: 10px;
+        }
+
+        .page {
+          padding: 20px;
+        }
+
+        .item {
+          grid-template-columns: 1fr;
+          gap: 15px;
+        }
+
+        .sample {
+          white-space: normal;
+        }
+
+        .code {
+          white-space: normal;
+          overflow-wrap: anywhere;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header>
+        <h1>ویژگی text-decoration در CSS</h1>
+        <p>محمد یحیی استقامت</p>
+      </header>
+
+      <h2 class="section-title">۱. مقادیر اصلی text-decoration</h2>
+
+      <div class="item">
+        <p class="sample underline">آموزش طراحی وب‌سایت</p>
+        <code class="code">text-decoration: underline;</code>
+      </div>
+
+      <div class="item">
+        <p class="sample overline">آموزش طراحی وب‌سایت</p>
+        <code class="code">text-decoration: overline;</code>
+      </div>
+
+      <div class="item">
+        <p class="sample line-through">فروش ویژه محصولات</p>
+        <code class="code">text-decoration: line-through;</code>
+      </div>
+
+      <div class="item">
+        <p class="sample none">فروش ویژه محصولات</p>
+        <code class="code">text-decoration: none;</code>
+      </div>
+
+      <div class="item">
+        <p class="sample spelling">این مطن دارای ختای املایی است</p>
+        <code class="code">text-decoration: spelling-error;</code>
+      </div>
+
+      <div class="item">
+        <p class="sample grammar">این جمله دارای خطای دستوری می باشند</p>
+        <code class="code">text-decoration: grammar-error;</code>
+      </div>
+
+      <h2 class="section-title">۲. ترکیب مقادیر text-decoration</h2>
+
+      <div class="item">
+        <p class="sample underline-overline">تخفیف ویژه خرید آنلاین</p>
+        <code class="code">text-decoration: underline overline;</code>
+      </div>
+
+      <div class="item">
+        <p class="sample underline-through">قیمت قبلی محصول</p>
+        <code class="code">text-decoration: underline line-through;</code>
+      </div>
+
+      <div class="item">
+        <p class="sample overline-through">پیشنهاد ویژه فروشگاه</p>
+        <code class="code">text-decoration: overline line-through;</code>
+      </div>
+
+      <h2 class="section-title">۳. ویژگی‌های تکمیلی text-decoration</h2>
+
+      <div class="item feature">
+        <p class="sample red">ثبت‌نام دوره طراحی وب</p>
+        <code class="code">text-decoration-color: #e23e48;</code>
+      </div>
+
+      <div class="item feature">
+        <p class="sample dotted">ارسال رایگان سفارش‌ها</p>
+        <code class="code">text-decoration-style: dotted;</code>
+      </div>
+
+      <div class="item feature">
+        <p class="sample dashed">یادگیری مهارت‌های کاربردی</p>
+        <code class="code">text-decoration-style: dashed;</code>
+      </div>
+
+      <div class="item feature">
+        <p class="sample wavy">برای مشاهده کلیک کنید</p>
+        <code class="code">text-decoration-style: wavy;</code>
+      </div>
+
+      <div class="item feature">
+        <p class="sample thick">قیمت با تخفیف ویژه</p>
+        <code class="code">
+          text-decoration-thickness: 4px;<br />
+          text-underline-offset: 8px;
+        </code>
+      </div>
+
+      <h2 class="section-title">۴. ترکیب ویژگی‌ها در یک دستور کاربردی</h2>
+      <div class="item feature">
+        <p class="sample combined">شروع یادگیری از همین امروز</p>
+        <code class="code">
+          text-decoration: underline wavy #159b79 3px;<br />
+          text-underline-offset: 10px;
+        </code>
+      </div>
+
+      <div class="note">
+        نکته: مقادیر spelling-error و grammar-error ممکن است در برخی مرورگرها
+        پشتیبانی نشوند یا به شکل قابل مشاهده نمایش داده نشوند.
+      </div>
+
+      <div class="footer">
+        با ترکیب رنگ، نوع خط و ضخامت، ظاهر متن‌ها را حرفه‌ای‌تر طراحی کنید.
+      </div>
+    </main>
+  </body>
+</html>
