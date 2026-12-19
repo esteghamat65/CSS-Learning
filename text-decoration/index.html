@@ -135,5 +135,33 @@
         </a>
       </div>
     </main>
+    
+<!-- شمارنده بازدید -->
+<div class="visitor-counter">
+    <span>تعداد بازدید این صفحه:</span>
+    <span id="visit-count"></span>
+</div>
+
+<script>
+    var counterTimer = setInterval(function () {
+        if (window.goatcounter &&
+            window.goatcounter.visit_count) {
+
+            clearInterval(counterTimer);
+
+            window.goatcounter.visit_count({
+                append: '#visit-count',
+                no_branding: true
+            });
+        }
+    }, 100);
+</script>
+
+<script
+    data-goatcounter="https://esteghamat.goatcounter.com/count"
+    async
+    src="https://gc.zgo.at/count.js">
+</script>
+
   </body>
 </html>
