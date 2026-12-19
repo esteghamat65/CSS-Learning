@@ -229,21 +229,6 @@ header p {
     line-height: 2;
 }
 
-.visitor-counter {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 8px;
-    margin: 35px auto 15px;
-    padding: 10px 18px;
-    width: fit-content;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    background-color: #f5f7fa;
-    color: #444;
-    font-size: 13px;
-}
-
 .footer {
     margin-top: 30px;
     padding: 22px 22px 0 22px;
@@ -254,6 +239,25 @@ header p {
     font-size: 21px;
     /* font-weight: bold; */
 }
+
+
+.visitor-counter {
+    width: 75px;
+    height: 75px;
+
+    margin: 30px auto;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #e8f4f2;
+    border: 3px solid #159b79;
+
+    box-shadow: 0 4px 12px rgba(21, 155, 121, 0.15);
+}
+
 
 @media (max-width: 900px) {
     body {
