@@ -240,25 +240,6 @@ header p {
     /* font-weight: bold; */
 }
 
-
-.visitor-counter {
-    width: 75px;
-    height: 75px;
-
-    margin: 30px auto;
-    border-radius: 50%;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    background: #e8f4f2;
-    border: 3px solid #159b79;
-
-    box-shadow: 0 4px 12px rgba(21, 155, 121, 0.15);
-}
-
-
 @media (max-width: 900px) {
     body {
         padding: 10px;
