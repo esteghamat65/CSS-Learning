@@ -135,52 +135,5 @@
         </a>
       </div>
     </main>
-    
-
-<!-- شمارنده بازدید -->
-<div class="visitor-counter">
-    <span id="visit-count"></span>
-</div>
-
-<script>
-    var timer = setInterval(function () {
-        if (window.goatcounter &&
-            window.goatcounter.visit_count) {
-
-            clearInterval(timer);
-
-            window.goatcounter.visit_count({
-                append: '#visit-count',
-                style: `
-                    div {
-                        border: none;
-                        background: transparent;
-                        padding: 0;
-                        margin: 0;
-                    }
-
-                    #gcvc-for,
-                    #gcvc-by {
-                        display: none;
-                    }
-
-                    #gcvc-views {
-                        color: #159b79;
-                        font-size: 25px;
-                        font-weight: bold;
-                    }
-                `
-            });
-        }
-    }, 100);
-</script>
-
-<script
-    data-goatcounter="https://esteghamat.goatcounter.com/count"
-    async
-    src="https://gc.zgo.at/count.js">
-</script>
-
-
   </body>
 </html>
