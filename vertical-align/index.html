@@ -2,17 +2,17 @@
 <html lang="fa-IR" dir="rtl">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="آزمایشگاه تعاملی ویژگی vertical-align در CSS؛ مشاهده و آزمایش زنده مقادیر مختلف"
+      content="آزمایشگاه تعاملی ویژگی vertical-align در CSS؛ مقادیر مختلف را زنده آزمایش کنید."
     />
-    <meta name="theme-color" content="#159b79" />
+    <meta name="theme-color" content="#102b2a" />
     <title>آزمایشگاه تعاملی vertical-align | آموزش CSS</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/style.css" />
@@ -21,35 +21,48 @@
   <body>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="#" aria-label="آزمایشگاه آموزش CSS">
-          <span class="brand-mark">CSS</span>
-          <span
-            ><strong>آزمایشگاه آموزش CSS</strong
+        <a
+          class="brand"
+          href="#top"
+          aria-label="بازگشت به ابتدای آزمایشگاه CSS"
+        >
+          <span class="brand-mark" aria-hidden="true">CSS</span>
+          <span class="brand-copy"
+            ><strong>آزمایشگاه CSS</strong
             ><small>یادگیری با آزمایش و مشاهده</small></span
           >
         </a>
-        <span class="header-tag"
-          ><span class="live-dot"></span> محیط تعاملی یادگیری</span
-        >
+        <div class="header-actions">
+          <span class="header-status"
+            ><span class="live-dot" aria-hidden="true"></span> محیط تعاملی
+            یادگیری</span
+          >
+          <a
+            class="channel-link channel-link-header"
+            href="https://eitaa.com/Esteghamat_Web"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="ورود به کانال آموزش طراحی سایت در ایتا"
+          >
+            <svg class="channel-icon" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M4.2 5.2A3.2 3.2 0 0 1 7.4 2h9.2a3.2 3.2 0 0 1 3.2 3.2v8.1a3.2 3.2 0 0 1-3.2 3.2h-4.1l-4.2 3.2c-.8.6-1.9 0-1.9-1v-2.2a3.2 3.2 0 0 1-2.2-3.1V5.2Z"
+              />
+              <path d="m7.8 9.2 8.5-3.1-3.1 8.5-1.7-3.6-3.7-1.8Z" />
+            </svg>
+            <span>عضویت در کانال ایتا</span>
+            <span class="external-mark" aria-hidden="true">↗</span>
+          </a>
+        </div>
       </div>
-      <a
-        class="channel-link"
-        href="et://resolve?domain=Esteghamat_Web"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        <img
-          src="https://eitaa.com/astro/figma-permitted.BnpFLeuN.svg"
-          alt=" آموزش طراحی سایت(استقامت)"
-        />
-        آموزش طراحی سایت - استقامت
-      </a>
     </header>
 
-    <main class="container">
+    <main class="container" id="top">
       <section class="hero">
         <div class="hero-copy">
-          <span class="eyebrow">CSS INTERACTIVE LAB</span>
+          <span class="eyebrow"
+            ><span class="eyebrow-line"></span> CSS INTERACTIVE LAB</span
+          >
           <h1>آزمایشگاه ویژگی <code>vertical-align</code></h1>
           <p>
             مقدارهای مختلف را انتخاب کن، نتیجه را زنده ببین و تفاوت تراز عمودی
@@ -61,14 +74,16 @@
           </div>
         </div>
         <div class="hero-art" aria-hidden="true">
-          <div class="art-line"></div>
-          <span class="art-text">Aa</span><span class="art-chip">align</span
-          ><span class="art-dot"></span>
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <span class="art-letter">Aa</span
+          ><span class="art-code">vertical-align</span
+          ><span class="art-point"></span>
         </div>
       </section>
 
-      <section class="intro-note">
-        <span class="note-icon">i</span>
+      <section class="intro-note" aria-label="ایده‌ی اصلی">
+        <span class="note-icon" aria-hidden="true">i</span>
         <p>
           <strong>ایده‌ی اصلی:</strong> ویژگی <code>vertical-align</code> در
           عناصر درون‌خطی و درون‌خطی‌ـ‌بلوک، موقعیت عمودی عنصر را نسبت به خط متن
@@ -81,16 +96,22 @@
           <span class="section-kicker">آزمایش شماره ۱</span>
           <h2>تراز تصویر و متن در یک خط</h2>
         </div>
-        <p>یکی از مقدارها را انتخاب کن و جای تصویر را نسبت به متن مقایسه کن.</p>
+        <p>یکی از مقدارها را انتخاب کن و جای عنصر را نسبت به متن مقایسه کن.</p>
       </section>
 
       <section class="lab-card">
         <div class="lab-toolbar">
-          <div>
-            <span class="status-dot"></span><strong>پیش‌نمایش زنده</strong>
+          <div class="toolbar-title">
+            <span class="status-dot" aria-hidden="true"></span
+            ><strong>پیش‌نمایش زنده</strong>
           </div>
-          <button class="reset-btn" id="resetInline" type="button">
-            بازنشانی آزمایش ↺
+          <button
+            class="button button-quiet reset-btn"
+            id="resetInline"
+            type="button"
+          >
+            <span class="button-icon" aria-hidden="true">↺</span> بازنشانی
+            آزمایش
           </button>
         </div>
         <div class="preview-stage">
@@ -101,54 +122,96 @@
           </p>
         </div>
         <div class="controls-area">
-          <h3>مقدار vertical-align را انتخاب کن</h3>
+          <h3>مقدار <code>vertical-align</code> را انتخاب کن</h3>
           <div
             class="value-grid"
             role="group"
             aria-label="مقادیر vertical-align"
           >
             <button
-              class="value-option active"
+              class="value-option is-active"
               type="button"
               data-value="baseline"
+              aria-pressed="true"
             >
               <code>baseline</code><small>هم‌ترازی با خط پایه</small>
             </button>
-            <button class="value-option" type="button" data-value="middle">
+            <button
+              class="value-option"
+              type="button"
+              data-value="middle"
+              aria-pressed="false"
+            >
               <code>middle</code><small>تراز میانی نسبت به متن</small>
             </button>
-            <button class="value-option" type="button" data-value="top">
+            <button
+              class="value-option"
+              type="button"
+              data-value="top"
+              aria-pressed="false"
+            >
               <code>top</code><small>بالای محدوده‌ی خط</small>
             </button>
-            <button class="value-option" type="button" data-value="bottom">
+            <button
+              class="value-option"
+              type="button"
+              data-value="bottom"
+              aria-pressed="false"
+            >
               <code>bottom</code><small>پایین محدوده‌ی خط</small>
             </button>
-            <button class="value-option" type="button" data-value="text-top">
+            <button
+              class="value-option"
+              type="button"
+              data-value="text-top"
+              aria-pressed="false"
+            >
               <code>text-top</code><small>بالای فونت متن والد</small>
             </button>
-            <button class="value-option" type="button" data-value="text-bottom">
+            <button
+              class="value-option"
+              type="button"
+              data-value="text-bottom"
+              aria-pressed="false"
+            >
               <code>text-bottom</code><small>پایین فونت متن والد</small>
             </button>
-            <button class="value-option" type="button" data-value="super">
+            <button
+              class="value-option"
+              type="button"
+              data-value="super"
+              aria-pressed="false"
+            >
               <code>super</code><small>موقعیت بالانویس</small>
             </button>
-            <button class="value-option" type="button" data-value="sub">
+            <button
+              class="value-option"
+              type="button"
+              data-value="sub"
+              aria-pressed="false"
+            >
               <code>sub</code><small>موقعیت زیرنویس</small>
             </button>
           </div>
           <div class="explanation" aria-live="polite">
             <div class="explanation-title">
-              <span>؟</span><strong id="valueTitle">baseline</strong>
+              <span class="question-icon" aria-hidden="true">؟</span
+              ><strong id="valueTitle">baseline</strong>
             </div>
             <p id="valueDescription">
               خط پایه‌ی عنصر با خط پایه‌ی متن والد هم‌تراز می‌شود. این مقدار،
               مقدار پیش‌فرض vertical-align است.
             </p>
             <div class="code-preview">
-              <span>CSS</span
+              <span class="code-label">CSS</span
               ><code id="cssValue">vertical-align: baseline;</code
-              ><button type="button" class="copy-btn" id="copyValue">
-                کپی
+              ><button type="button" class="button button-copy" id="copyValue">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <rect x="8" y="8" width="12" height="12" rx="2" />
+                  <path
+                    d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                  /></svg
+                ><span>کپی</span>
               </button>
             </div>
           </div>
@@ -164,7 +227,6 @@
           با جابه‌جاکردن لغزنده، عنصر را نسبت به موقعیت پایه بالا و پایین ببر.
         </p>
       </section>
-
       <section class="lab-card numeric-lab">
         <div class="numeric-preview">
           <span class="stage-label">پیش‌نمایش مقدار سفارشی</span>
@@ -179,16 +241,26 @@
         </div>
         <div class="numeric-controls">
           <div class="control-tabs" role="group" aria-label="نوع مقدار">
-            <button type="button" class="tab-btn active" data-unit="px">
-              پیکسل (px)
+            <button
+              type="button"
+              class="tab-btn is-active"
+              data-unit="px"
+              aria-pressed="true"
+            >
+              پیکسل <bdi>(px)</bdi>
             </button>
-            <button type="button" class="tab-btn" data-unit="%">
-              درصد (%)
+            <button
+              type="button"
+              class="tab-btn"
+              data-unit="%"
+              aria-pressed="false"
+            >
+              درصد <bdi>(%)</bdi>
             </button>
           </div>
           <label class="range-label" for="numericRange"
             ><span>میزان جابه‌جایی</span
-            ><strong id="rangeNumber">0</strong></label
+            ><strong id="rangeNumber">۰</strong></label
           >
           <input
             id="numericRange"
@@ -198,15 +270,23 @@
             value="0"
             step="1"
           />
-          <div class="range-ends"><span>پایین‌تر</span><span>بالاتر</span></div>
+          <div class="range-ends" dir="ltr">
+            <span dir="rtl">پایین‌تر</span><span dir="rtl">بالاتر</span>
+          </div>
           <p class="small-hint" id="numericHint">
             عدد مثبت، عنصر را بالاتر و عدد منفی، آن را پایین‌تر از موقعیت پایه
             قرار می‌دهد.
           </p>
           <div class="code-preview">
-            <span>CSS</span><code id="numericCss">vertical-align: 0px;</code
-            ><button type="button" class="copy-btn" id="copyNumeric">
-              کپی
+            <span class="code-label">CSS</span
+            ><code id="numericCss">vertical-align: 0px;</code
+            ><button type="button" class="button button-copy" id="copyNumeric">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="8" y="8" width="12" height="12" rx="2" />
+                <path
+                  d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+                /></svg
+              ><span>کپی</span>
             </button>
           </div>
         </div>
@@ -221,8 +301,10 @@
       </section>
       <section class="example-grid">
         <article class="mini-card">
-          <span class="mini-label">SUPER · بالانویس</span>
-          <div class="formula">
+          <span class="mini-label"
+            ><bdi>SUPER</bdi><span aria-hidden="true">·</span> بالانویس</span
+          >
+          <div class="formula" dir="ltr">
             x<span class="sup-demo">2</span> + y<span class="sup-demo">2</span>
             = z
           </div>
@@ -233,8 +315,10 @@
           <code>vertical-align: super;</code>
         </article>
         <article class="mini-card">
-          <span class="mini-label">SUB · زیرنویس</span>
-          <div class="formula">H<span class="sub-demo">2</span>O</div>
+          <span class="mini-label"
+            ><bdi>SUB</bdi><span aria-hidden="true">·</span> زیرنویس</span
+          >
+          <div class="formula" dir="ltr">H<span class="sub-demo">2</span>O</div>
           <p>
             برای نمایش عددها یا نشانه‌هایی که باید پایین‌تر از خط پایه قرار
             بگیرند.
@@ -253,7 +337,10 @@
           <span class="section-kicker">آزمایش شماره ۴</span>
           <h2>تراز عمودی در سلول‌های جدول</h2>
         </div>
-        <p>در سلول‌های جدول، معنی top و middle و bottom ملموس‌تر است.</p>
+        <p>
+          در سلول‌های جدول، معنی <code>top</code> و <code>middle</code> و
+          <code>bottom</code> ملموس‌تر است.
+        </p>
       </section>
       <section class="lab-card table-lab">
         <div
@@ -261,17 +348,36 @@
           role="group"
           aria-label="تراز عمودی سلول‌های جدول"
         >
-          <button type="button" class="table-align active" data-table="top">
+          <button
+            type="button"
+            class="table-align is-active"
+            data-table="top"
+            aria-pressed="true"
+          >
             <code>top</code><small>بالای سلول</small>
           </button>
-          <button type="button" class="table-align" data-table="middle">
+          <button
+            type="button"
+            class="table-align"
+            data-table="middle"
+            aria-pressed="false"
+          >
             <code>middle</code><small>وسط سلول</small>
           </button>
-          <button type="button" class="table-align" data-table="bottom">
+          <button
+            type="button"
+            class="table-align"
+            data-table="bottom"
+            aria-pressed="false"
+          >
             <code>bottom</code><small>پایین سلول</small>
           </button>
         </div>
-        <div class="table-wrap">
+        <div
+          class="table-wrap"
+          tabindex="0"
+          aria-label="جدول نمونه؛ برای مشاهده‌ی کامل در موبایل می‌توان افقی پیمایش کرد"
+        >
           <table class="demo-table">
             <thead>
               <tr>
@@ -292,17 +398,25 @@
             </tbody>
           </table>
         </div>
-        <p class="table-caption" id="tableCaption">
+        <p class="table-caption" id="tableCaption" aria-live="polite">
           در این حالت، محتوای سلول‌ها در بالای فضای عمودی سلول قرار می‌گیرد.
         </p>
         <div class="code-preview">
-          <span>CSS</span><code id="tableCss">td { vertical-align: top; }</code
-          ><button type="button" class="copy-btn" id="copyTable">کپی</button>
+          <span class="code-label">CSS</span
+          ><code id="tableCss">td { vertical-align: top; }</code
+          ><button type="button" class="button button-copy" id="copyTable">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="8" y="8" width="12" height="12" rx="2" />
+              <path
+                d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"
+              /></svg
+            ><span>کپی</span>
+          </button>
         </div>
       </section>
 
       <section class="knowledge-box">
-        <div class="knowledge-icon">✦</div>
+        <div class="knowledge-icon" aria-hidden="true">✦</div>
         <div>
           <h2>چند نکته‌ی مهم که باید به خاطر بسپاری</h2>
           <ul>
@@ -328,26 +442,36 @@
       </section>
 
       <footer class="site-footer">
-        <div class="footer-brand">
-          <span class="brand-mark">CSS</span>
-          <div>
-            <strong>آموزش طراحی وب‌سایت</strong
-            ><small>یادگیری مفاهیم CSS با مثال‌های تعاملی</small>
+        <div class="footer-main">
+          <div class="footer-brand">
+            <span class="brand-mark" aria-hidden="true">CSS</span>
+            <div>
+              <strong>آموزش طراحی وب‌سایت</strong
+              ><small>یادگیری مفاهیم CSS با مثال‌های تعاملی</small>
+            </div>
           </div>
+          <p>
+            طراحی و گردآوری محتوای آموزشی: <strong>محمد یحیی استقامت</strong>
+          </p>
         </div>
-        <p>طراحی و گردآوری محتوای آموزشی: محمد یحیی استقامت</p>
         <a
-          class="channel-link"
-          href="et://resolve?domain=Esteghamat_Web"
+          class="channel-link channel-link-footer"
+          href="https://eitaa.com/Esteghamat_Web"
           target="_blank"
           rel="noopener noreferrer"
         >
-          <img
-            src="https://eitaa.com/astro/figma-permitted.BnpFLeuN.svg"
-            alt=" آموزش طراحی سایت(استقامت)"
-          />
-          آموزش طراحی سایت - استقامت
+          <svg class="channel-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path
+              d="M4.2 5.2A3.2 3.2 0 0 1 7.4 2h9.2a3.2 3.2 0 0 1 3.2 3.2v8.1a3.2 3.2 0 0 1-3.2 3.2h-4.1l-4.2 3.2c-.8.6-1.9 0-1.9-1v-2.2a3.2 3.2 0 0 1-2.2-3.1V5.2Z"
+            />
+            <path d="m7.8 9.2 8.5-3.1-3.1 8.5-1.7-3.6-3.7-1.8Z" />
+          </svg>
+          <span>به کانال آموزش طراحی سایت - استقامت بپیوند</span
+          ><span class="external-mark" aria-hidden="true">↗</span>
         </a>
+        <span class="footer-caption"
+          >محتوای آموزشی برای یادگیری مفهومی و تمرین عملی CSS</span
+        >
       </footer>
     </main>
   </body>
